@@ -1,0 +1,197 @@
+/* Шапка сайта */
+
+.header {
+    background: #53322b;
+    padding: 10px 0;
+}
+
+.header_block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Левая часть */
+.header_left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Логотип */
+.logo {
+    font-size: 32px;
+    margin: 0;
+    flex-shrink: 0; /* логотип не сжимается */
+}
+
+.logo a {
+    color: #f5f5f5;
+    text-decoration: none;
+}
+
+.logo a:hover {
+    color: #ffd7ad;
+}
+
+/* Навигация */
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav_menu {
+    flex: 1;
+}
+
+.nav_spisok {
+    display: flex;
+    gap: 2px;
+    flex-wrap: wrap; /* кнопки переносятся если не влезают */
+}
+
+/* Кнопки навигации */
+.button_nav,
+.button_use {
+    display: inline-block;
+    padding: 10px 14px;
+    font-size: 20px;
+    color: #ffffff;
+    border-radius: 5px;
+    white-space: nowrap; /* текст кнопки не переносится */
+}
+
+.button_nav:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffd7ad;
+}
+
+.button_use {
+    background-color: #773d31;
+    font-weight: bold;
+}
+
+.button_use:hover {
+    background-color: #9c8177;
+}
+
+/* Правая часть */
+.header_right {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+/* Средние экраны: ноутбуки 1024px-1200px */
+@media (max-width: 1200px) {
+    .button_nav,
+    .button_use {
+        padding: 10px 10px;
+        font-size: 15px;
+    }
+}
+
+/* Небольшие ноутбуки: 900px-1024px */
+@media (max-width: 1024px) {
+    .header_left {
+        gap: 10px;
+    }
+
+    .button_nav,
+    .button_use {
+        padding: 9px 8px;
+        font-size: 14px;
+    }
+}
+
+/* Планшеты и меньше: до 800px — вертикальный layout */
+@media (max-width: 800px) {
+    .header_block {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .header_left {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 36px;
+    }
+
+    .nav_menu {
+        width: 100%;
+    }
+
+    .nav_spisok {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .button_nav,
+    .button_use {
+        padding: 10px 14px;
+        font-size: 16px;
+    }
+
+    .header_right {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 38px !important;
+    }
+
+    .button_nav,
+    .button_use {
+        font-size: 22px !important;
+        padding: 14px 18px !important;
+    }
+}
+/* Логотип-картинка */
+.logo_img {
+    width: 120px;
+    height: 60px;
+    object-fit: contain; /* пропорции не ломаются */
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Средние экраны */
+@media (max-width: 1024px) {
+    .logo_img {
+        width: 100px;
+        height: 50px;
+    }
+}
+
+/* Планшеты */
+@media (max-width: 800px) {
+    .logo_img {
+        width: 110px;
+        height: 55px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .logo_img {
+        width: 130px !important;
+        height: 65px !important;
+    }
+}

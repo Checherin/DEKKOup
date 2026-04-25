@@ -1,0 +1,68 @@
+/* Переключатель табов в админ-панели */
+
+.admin_tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* табы переносятся на новую строку если не влезают */
+    gap: 5px;
+    padding: 25px 20px 0 20px;
+    background-color: #3e2723;
+    border-radius: 8px 8px 0 0;
+}
+
+.admin_tab {
+    padding: 14px 28px;
+    font-size: 18px;
+    color: #d7ccc8;
+    text-decoration: none;
+    border-radius: 6px 6px 0 0;
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+    white-space: nowrap;
+}
+
+.admin_tab:hover {
+    color: #ffffff;
+    border-bottom: 3px solid #a1887f;
+}
+
+.admin_tab_active {
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 3px solid #ffffff;
+}
+
+.admin_tab_active:hover {
+    color: #ffffff;
+    border-bottom: 3px solid #ffffff;
+}
+
+.admin_tab_content {
+    background-color: #efebe9;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .admin_tabs {
+        padding: 15px 10px 0 10px;
+        gap: 4px;
+        border-radius: 6px 6px 0 0;
+    }
+
+    .admin_tab {
+        font-size: 22px !important;
+        padding: 14px 20px !important;
+        border-radius: 5px 5px 0 0;
+    }
+}
+
+/* Планшеты */
+@media (min-width: 481px) and (max-width: 768px) {
+    .admin_tab {
+        font-size: 20px;
+        padding: 13px 22px;
+    }
+}

@@ -1,0 +1,578 @@
+/* Главная страница */
+
+/* Первая секция */
+.index {
+    background: #efebe9;
+    padding: 60px 0;
+}
+
+.index_block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.index_text {
+    flex: 1;
+}
+
+.index_title {
+    font-size: 40px;
+    color: #3e2723;
+    margin-bottom: 20px;
+}
+
+.index_comment {
+    font-size: 22px;
+    color: #4e342e;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.index_voda {
+    font-size: 19px;
+    color: #5d4037;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.index_button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: #8d6e63;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.index_button:hover {
+    background: #a1887f;
+}
+
+.index_button a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.index_image {
+    flex: 1;
+}
+
+.index_image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Преимущества */
+.advantages {
+    padding: 60px 0;
+    background: #fff;
+}
+
+.advantages_block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.advantages_title {
+    font-size: 38px;
+    text-align: center;
+    color: #3e2723;
+    margin-bottom: 20px;
+}
+
+.advantages_voda {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 50px auto;
+    font-size: 19px;
+    color: #5d4037;
+    line-height: 1.7;
+}
+
+.advantages_list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.advantage {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.advantage:hover {
+    background: #efebe9;
+}
+
+.advantage_icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px auto;
+}
+
+.advantage_title {
+    font-size: 24px;
+    color: #3e2723;
+    margin-bottom: 15px;
+}
+
+.advantage_comment {
+    font-size: 18px;
+    color: #5d4037;
+    line-height: 1.6;
+}
+
+/* Галерея */
+.gallery {
+    padding: 60px 0;
+    background: #efebe9;
+}
+
+.gallery_block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.gallery_title {
+    font-size: 38px;
+    color: #3e2723;
+    margin-bottom: 20px;
+}
+
+.gallery_voda {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    font-size: 19px;
+    color: #5d4037;
+    line-height: 1.7;
+}
+
+.gallery_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.gallery_list img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery_list img:hover {
+    opacity: 0.9;
+}
+
+.gallery_button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: #8d6e63;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.gallery_button:hover {
+    background: #a1887f;
+}
+
+.gallery_button a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Отзывы */
+.review-section {
+    padding: 60px 0;
+    background: #fff;
+}
+
+.review_block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.review_title {
+    font-size: 38px;
+    color: #3e2723;
+    margin-bottom: 20px;
+}
+
+.review_voda {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    font-size: 19px;
+    color: #5d4037;
+    line-height: 1.7;
+}
+
+.review_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.review {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: left;
+}
+
+.review:hover {
+    background: #efebe9;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.review_text {
+    font-style: italic;
+    font-size: 18px;
+    color: #5d4037;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.review_user {
+    font-weight: bold;
+    color: #3e2723;
+    text-align: right;
+    font-size: 18px;
+}
+
+/* Блок формы отзыва */
+.review_form_block {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 35px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 50px; /* отступ между формой и списком отзывов */
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.review_form_title {
+    font-size: 26px;
+    color: #3e2723;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Поля формы отзыва */
+.review_form_group {
+    margin-bottom: 20px;
+}
+
+.review_form_group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #3e2723;
+    font-size: 18px;
+}
+
+.review_form_group input[type="text"],
+.review_form_group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d7ccc8;
+    border-radius: 5px;
+    font-size: 17px;
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.review_form_group input:focus,
+.review_form_group textarea:focus {
+    outline: none;
+    border-color: #8d6e63;
+    background-color: #ffffff;
+}
+
+.review_form_group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* Кнопка отправки */
+.review_submit_button {
+    width: 100%;
+    padding: 14px;
+    background-color: #8d6e63;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.review_submit_button:hover {
+    background-color: #a1887f;
+}
+
+/* Подсказка для незалогиненных */
+.review_login_hint {
+    text-align: center;
+    font-size: 18px;
+    color: #5d4037;
+    margin-bottom: 40px;
+}
+
+.review_login_hint a {
+    color: #8d6e63;
+    font-weight: bold;
+}
+
+.review_login_hint a:hover {
+    color: #6d4c41;
+    text-decoration: underline;
+}
+
+/* Сообщение когда отзывов нет */
+.review_empty {
+    text-align: center;
+    font-size: 18px;
+    color: #5d4037;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    width: 100%;
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .review_form_block {
+        padding: 25px 20px;
+        margin-bottom: 35px;
+    }
+
+    .review_form_title {
+        font-size: 34px !important;
+    }
+
+    .review_form_group label {
+        font-size: 26px !important;
+    }
+
+    .review_form_group input[type="text"],
+    .review_form_group textarea {
+        padding: 16px 18px !important;
+        font-size: 24px !important;
+    }
+
+    .review_submit_button {
+        font-size: 28px !important;
+        padding: 18px !important;
+    }
+
+    .review_login_hint,
+    .review_empty {
+        font-size: 26px !important;
+    }
+}
+
+/* Планшеты */
+@media (min-width: 481px) and (max-width: 768px) {
+    .review_form_block {
+        padding: 30px 25px;
+        margin-bottom: 40px;
+    }
+
+    .review_form_title {
+        font-size: 32px;
+    }
+
+    .review_form_group label {
+        font-size: 24px;
+    }
+
+    .review_form_group input[type="text"],
+    .review_form_group textarea {
+        padding: 15px 17px;
+        font-size: 22px;
+    }
+
+    .review_submit_button {
+        font-size: 26px;
+        padding: 17px;
+    }
+
+    .review_login_hint,
+    .review_empty {
+        font-size: 24px;
+    }
+}
+/* Планшеты */
+@media (max-width: 1020px) {
+    .advantages_list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Телефоны - ПЕРВЫЙ для приоритета */
+@media (max-width: 500px) {
+    .index {
+        padding: 40px 0;
+    }
+    
+    .index_title {
+        font-size: 46px !important;
+    }
+    
+    .index_comment {
+        font-size: 30px !important;
+    }
+    
+    .index_voda {
+        font-size: 28px !important;
+    }
+    
+    .advantages,
+    .gallery,
+    .review-section {
+        padding: 40px 0;
+    }
+    
+    .advantages_title,
+    .gallery_title,
+    .review_title {
+        font-size: 44px !important;
+    }
+    
+    .advantages_voda,
+    .gallery_voda,
+    .review_voda {
+        font-size: 28px !important;
+    }
+    
+    .advantage {
+        padding: 25px 15px;
+    }
+    
+    .advantage_title {
+        font-size: 32px !important;
+    }
+    
+    .advantage_comment {
+        font-size: 26px !important;
+    }
+    
+    .review {
+        padding: 25px;
+    }
+    
+    .review_text,
+    .review_user {
+        font-size: 26px !important;
+    }
+    
+    .index_block {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .advantages_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .gallery_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .gallery_list img {
+        height: 250px;
+    }
+    
+    .review_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* Планшеты - точный диапазон */
+@media (min-width: 501px) and (max-width: 780px) {
+    .index_block {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .index_title {
+        font-size: 44px;
+    }
+    
+    .index_comment {
+        font-size: 28px;
+    }
+    
+    .index_voda {
+        font-size: 26px;
+    }
+    
+    .advantages_title,
+    .gallery_title,
+    .review_title {
+        font-size: 42px;
+    }
+    
+    .advantages_voda,
+    .gallery_voda,
+    .review_voda {
+        font-size: 26px;
+    }
+    
+    .advantages_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .advantage_title {
+        font-size: 30px;
+    }
+    
+    .advantage_comment {
+        font-size: 24px;
+    }
+    
+    .gallery_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .gallery_list img {
+        height: 250px;
+    }
+    
+    .review_list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .review_text,
+    .review_user {
+        font-size: 24px;
+    }
+}

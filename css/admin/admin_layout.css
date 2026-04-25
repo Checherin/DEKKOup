@@ -1,0 +1,27 @@
+/* Общий layout админ-панели */
+
+.admin_section {
+    padding: 60px 0;
+    background-color: #efebe9;
+    min-height: 70vh;
+}
+
+.admin_container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Планшеты */
+@media (max-width: 768px) {
+    .admin_section {
+        padding: 50px 0;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .admin_section {
+        padding: 40px 0;
+    }
+}

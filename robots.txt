@@ -1,0 +1,16 @@
+User-agent: *
+
+# Разрешаем публичные страницы
+Allow: /application/guest/
+Allow: /css/
+Allow: /application/photo/
+
+# Закрываем служебные разделы
+Disallow: /application/admin/
+Disallow: /application/user/
+Disallow: /application/auth/
+Disallow: /database/
+Disallow: /components/
+
+# Карта сайта
+Sitemap: https://dekkomebel.ru/sitemap.xml

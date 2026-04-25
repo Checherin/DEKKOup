@@ -1,0 +1,153 @@
+/* Футер сайта */
+
+.footer {
+    background-color: #3e2723;
+    color: #f5f5f5;
+    padding: 40px 0 20px 0;
+    margin-top: 60px;
+}
+
+.footer_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer_content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-contact {
+    color: #efebe9;
+    text-decoration: underline !important;
+}
+
+.footer_section {
+    flex: 1;
+}
+
+.footer_section h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #d7ccc8;
+}
+
+.footer_section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    color: #efebe9;
+}
+
+.footer_section p b {
+    color: #d7ccc8;
+}
+
+/* Ссылки */
+.footer_links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer_links li {
+    margin-bottom: 10px;
+}
+
+.footer_links a,
+.social_link,
+.map_link {
+    color: #efebe9;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.footer_links a:hover,
+.social_link:hover,
+.map_link:hover {
+    color: #8d6e63;
+}
+
+.social_link,
+.map_link {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Нижняя часть */
+.footer_bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(215, 204, 200, 0.2);
+}
+
+.footer_bottom p {
+    font-size: 16px;
+    color: #bcaaa4;
+    margin: 0;
+}
+
+/* Телефоны - ПЕРВЫЙ для приоритета */
+@media (max-width: 480px) {
+    .footer {
+        padding: 30px 0 15px 0;
+    }
+
+    .footer_section h3 {
+        font-size: 30px !important;
+    }
+    
+    .footer_section p,
+    .footer_links a,
+    .social_link,
+    .map_link {
+        font-size: 26px !important;
+    }
+
+    .footer_bottom p {
+        font-size: 24px !important;
+    }
+    
+    .footer_content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer_section {
+        text-align: center;
+    }
+}
+
+/* Планшеты */
+@media (min-width: 481px) and (max-width: 768px) {
+    .footer {
+        padding: 35px 0 18px 0;
+    }
+
+    .footer_content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer_section {
+        text-align: center;
+    }
+
+    .footer_section h3 {
+        font-size: 28px;
+    }
+
+    .footer_section p,
+    .footer_links a,
+    .social_link,
+    .map_link {
+        font-size: 24px;
+    }
+    
+    .footer_bottom p {
+        font-size: 22px;
+    }
+}
